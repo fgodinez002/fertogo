@@ -1,0 +1,474 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- FERTOGO -->
+  <meta charset="UTF-8">
+  <meta name="description" content="Plataforma de ecommerce que ofrece una amplia variedad de productos en un solo lugar.">
+  <meta name="keywords" content="compras en línea, tienda online, e-commerce, envíos a domicilio, ofertas y descuentos, productos para todos, compras fáciles y rápidas, marketplace, variedad de productos, compras seguras">
+  <meta name="author" content="John Doe">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FUENTES -->
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+  <!-- LUCIDE ICONS -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <title>FertoGO | E-commerce</title>
+</head>
+
+<body>
+
+<!-- ENCABEZADO DE LA PÁGINA -->
+<header class="header-fertogo">
+  <div class="container header-inner">
+
+    <a href="#inicio" class="logo-fertogo">
+      <img src="img/logo.jpg" alt="Logo de FertoGo">
+    </a>
+
+    <nav class="main-nav" id="mobile-menu">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#oferta">Oferta</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero hacer un pedido en FertoGo.')">
+        <i data-lucide="message-circle"></i> Enviar
+      </button>
+    </nav>
+
+    <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">☰</button>
+
+  </div>
+</header>
+
+<!-- INICIO DEL CONTENIDO PRINCIPAL -->
+<main>
+
+  <!-- HERO -->
+  <section id="inicio" class="container hero-section">
+
+    <div class="hero-content fade-in-up">
+      <p class="eyebrow">En esta página encontrarás diferentes artículos</p>
+
+      <h1 class="hero-title">FertoGo</h1>
+
+      <p class="hero-subtitle">
+        FertoGo es una plataforma de e-commerce que ofrece una amplia variedad de productos en un solo lugar, con compras fáciles, rápidas y seguras.
+      </p>
+
+      <a href="#productos" class="btn btn-coffee hero-cta">
+        Encuentra lo que tenemos para ti
+        <i data-lucide="arrow-right" class="icon-sm"></i>
+      </a>
+    </div>
+
+    <div class="hero-media">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+
+      <img
+        src="img/HERO.jpg"
+        alt="Imagen principal de FertoGo"
+        width="1600"
+        height="1104"
+        class="hero-image"
+      />
+    </div>
+
+  </section>
+
+  <!-- OFERTA -->
+  <section id="oferta" class="about-section">
+
+    <div class="container about-grid">
+
+      <img
+        src="img/nosotros.jpg"
+        alt="Ofertas y descuentos en FertoGo"
+        loading="lazy"
+        width="1008"
+        height="1200"
+        class="about-image"
+      />
+
+      <div>
+        <p class="eyebrow text-sand">Oferta</p>
+
+        <h2 class="section-title">Ofertas y descuentos para todos</h2>
+
+        <p class="about-text">
+          En FertoGo reunimos productos para todos en un solo lugar. Nuestro objetivo es que comprar en línea sea fácil, rápido y seguro, con envíos a domicilio y precios accesibles.
+        </p>
+
+        <p class="about-text">
+          Aprovecha nuestras ofertas y descuentos, y descubre la variedad de productos que tenemos para ti.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section id="productos" class="container menu-section">
+
+    <div class="section-header-center">
+      <p class="eyebrow">Productos</p>
+
+      <h2 class="section-title">Variedad de productos</h2>
+
+      <p class="muted-note">
+        Descubre nuestra selección de artículos para todos los gustos.
+      </p>
+    </div>
+
+    <div class="products-grid">
+
+      <!-- PRODUCTO 1 -->
+      <article class="product-card">
+        <div class="product-image-wrap">
+          <img src="img/producto1.jpg" alt="Lip gloss hidratante" loading="lazy" width="816" height="816">
+        </div>
+
+        <div class="product-body">
+          <div class="product-header">
+            <h3>Lip gloss hidratante</h3>
+            <span class="product-price">Consultar</span>
+          </div>
+
+          <p class="product-desc">
+            Dale a tus labios un toque de brillo y suavidad con un acabado ligero, ideal para complementar tu maquillaje diario.
+          </p>
+        </div>
+      </article>
+
+      <!-- PRODUCTO 2 -->
+      <article class="product-card">
+        <div class="product-image-wrap">
+          <img src="img/producto2.jpg" alt="Sérum facial" loading="lazy" width="816" height="816">
+        </div>
+
+        <div class="product-body">
+          <div class="product-header">
+            <h3>Sérum facial</h3>
+            <span class="product-price">Consultar</span>
+          </div>
+
+          <p class="product-desc">
+            Un básico para tu rutina de cuidado facial que ayuda a mantener la piel con una apariencia fresca e hidratada.
+          </p>
+        </div>
+      </article>
+
+      <!-- PRODUCTO 3 -->
+      <article class="product-card">
+        <div class="product-image-wrap">
+          <img src="img/producto3.jpg" alt="Máscara de pestañas" loading="lazy" width="816" height="816">
+        </div>
+
+        <div class="product-body">
+          <div class="product-header">
+            <h3>Máscara de pestañas</h3>
+            <span class="product-price">Consultar</span>
+          </div>
+
+          <p class="product-desc">
+            Realza tu mirada y aporta definición a tus pestañas para lograr un look natural o más intenso.
+          </p>
+        </div>
+      </article>
+
+      <!-- PRODUCTO 4 -->
+      <article class="product-card">
+        <div class="product-image-wrap">
+          <img src="img/producto4.jpg" alt="Blush compacto" loading="lazy" width="816" height="816">
+        </div>
+
+        <div class="product-body">
+          <div class="product-header">
+            <h3>Blush compacto</h3>
+            <span class="product-price">Consultar</span>
+          </div>
+
+          <p class="product-desc">
+            Añade un toque de color a tus mejillas y crea un acabado fresco que puedes adaptar a cualquier ocasión.
+          </p>
+        </div>
+      </article>
+
+      <!-- PRODUCTO 5 -->
+      <article class="product-card">
+        <div class="product-image-wrap">
+          <img src="img/producto5.jpg" alt="Protector solar facial" loading="lazy" width="816" height="816">
+        </div>
+
+        <div class="product-body">
+          <div class="product-header">
+            <h3>Protector solar facial</h3>
+            <span class="product-price">Consultar</span>
+          </div>
+
+          <p class="product-desc">
+            Protege tu piel durante el día y conviértelo en un paso esencial de tu rutina antes del maquillaje.
+          </p>
+        </div>
+      </article>
+
+      <!-- PRODUCTO 6 -->
+      <article class="product-card">
+        <div class="product-image-wrap">
+          <img src="img/producto6.jpg" alt="Set de brochas de maquillaje" loading="lazy" width="816" height="816">
+        </div>
+
+        <div class="product-body">
+          <div class="product-header">
+            <h3>Set de brochas</h3>
+            <span class="product-price">Consultar</span>
+          </div>
+
+          <p class="product-desc">
+            Incluye herramientas prácticas para aplicar y difuminar tus productos de maquillaje de manera uniforme.
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- DIFERENCIADORES / BENEFICIOS -->
+  <section id="beneficios" class="perks-section">
+
+    <div class="container perks-grid">
+
+      <!-- BENEFICIO 1 -->
+      <div class="perk-item">
+        <span class="perk-icon">
+          <i data-lucide="hand-heart"></i>
+        </span>
+
+        <h3>Variedad de productos</h3>
+
+        <p>Encuentra una amplia variedad de productos en un solo lugar.</p>
+      </div>
+
+      <!-- BENEFICIO 2 -->
+      <div class="perk-item">
+        <span class="perk-icon">
+          <i data-lucide="hand-heart"></i>
+        </span>
+
+        <h3>Envíos a domicilio</h3>
+
+        <p>Recibe tus compras directamente en la puerta de tu casa.</p>
+      </div>
+
+      <!-- BENEFICIO 3 -->
+      <div class="perk-item">
+        <span class="perk-icon">
+          <i data-lucide="hand-heart"></i>
+        </span>
+
+        <h3>Ofertas y descuentos</h3>
+
+        <p>Aprovecha promociones y precios especiales en tus productos favoritos.</p>
+      </div>
+
+      <!-- BENEFICIO 4 -->
+      <div class="perk-item">
+        <span class="perk-icon">
+          <i data-lucide="hand-heart"></i>
+        </span>
+
+        <h3>Compras fáciles, rápidas y seguras</h3>
+
+        <p>Disfruta de una experiencia de compra sencilla y de confianza.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DIRECCIÓN Y CONTACTO -->
+  <section id="contacto" class="container contact-section">
+
+    <div>
+      <p class="eyebrow">Contacto</p>
+
+      <h2 class="section-title">Escríbenos</h2>
+
+      <p class="muted-note">
+        Pregunta tus dudas y nosotros te las resolvemos.
+      </p>
+
+      <ul class="contact-list">
+
+        <!-- DIRECCIÓN -->
+        <li>
+          <a href="https://maps.app.goo.gl/VSWCp4ts159d5ytz6"
+             target="_blank"
+             rel="noopener noreferrer">
+
+            <i data-lucide="map-pin" class="contact-icon"></i>
+
+            Blvd. Calacoaya 7, La Ermita, 52970 Cdad. López Mateos, Méx.
+
+          </a>
+        </li>
+
+        <!-- TELÉFONO -->
+        <li>
+          <i data-lucide="phone" class="contact-icon"></i>
+          (55)15126245
+        </li>
+
+        <!-- CORREO -->
+        <li>
+          <i data-lucide="mail" class="contact-icon"></i>
+
+          <a href="f.godinez002@gmail.com">
+            f.godinez002@gmail.com
+          </a>
+        </li>
+
+        <!-- HORARIO -->
+        <li>
+          <i data-lucide="clock" class="contact-icon"></i>
+          10:00 AM - 8:00 PM
+        </li>
+
+      </ul>
+
+      <!-- WHATSAPP -->
+      <a
+        href="https://wa.me/525521783699"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn primary whatsapp-btn"
+      >
+        <i data-lucide="message-circle" class="icon-sm"></i>
+        WhatsApp
+      </a>
+
+      <p class="footnote">
+        +52 55-21-78-36-99
+      </p>
+
+    </div>
+
+    <!-- FORMULARIO: DUDAS Y SUGERENCIAS -->
+    <form id="contact-form" class="contact-form" novalidate>
+
+      <div class="form-group">
+        <label for="name">Nombre</label>
+
+        <input
+          id="name"
+          name="name"
+          type="text"
+          maxlength="100"
+          required
+        >
+
+        <p id="error-name" class="error-text" aria-live="polite"></p>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Correo electrónico</label>
+
+        <input
+          id="email"
+          name="email"
+          type="email"
+          maxlength="255"
+          required
+        >
+
+        <p id="error-email" class="error-text" aria-live="polite"></p>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Mensaje</label>
+
+        <textarea
+          id="message"
+          name="message"
+          rows="5"
+          maxlength="1000"
+          required
+        ></textarea>
+
+        <p id="error-message" class="error-text" aria-live="polite"></p>
+      </div>
+
+      <button type="submit" class="btn-formulario">
+        Enviar mensaje
+      </button>
+
+      <p id="form-status" class="form-status" role="status" hidden>
+        ¡Formulario enviado con éxito! ¡Nos pondremos en contacto contigo pronto!
+      </p>
+
+    </form>
+
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer" id="footer">
+
+  <div class="container footer-inner">
+
+    <a href="#inicio" class="logo logo-light" aria-label="FertoGo, inicio">
+      <span class="logo-text">FertoGo</span>
+    </a>
+
+    <nav class="footer-nav" aria-label="Navegación pie de página">
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#beneficios">Beneficios</a>
+      <a href="#oferta">Oferta</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="social-links">
+      <a href="https://www.instagram.com/itsfergo_?lqvp=OG9qb2RmeW9pam53&utm_source=qr" aria-label="instagram">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a href="https://www.facebook.com/share/1FVEPvWTfk/?mibextid=wwXIfr" aria-label="facebook">
+        <i class="fa-brands fa-facebook"></i>
+      </a>
+
+      <a href="https://www.tiktok.com/@itsfergo_?_r=1&_t=ZS-9BjEsrhj17t" aria-label="tiktok">
+        <i class="fa-brands fa-tiktok"></i>
+      </a>
+    </div>
+
+  </div>
+
+  <p class="copyright">
+    © <span id="current-year"></span> FertoGo. Todos los derechos reservados.
+  </p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+<script src="js/script.js"></script>
+
+<!-- INICIALIZAR ICONOS LUCIDE -->
+<script>
+  lucide.createIcons();
+
+  // Año automático del copyright
+  document.getElementById("current-year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
